@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111c35"><title>Quantum Path | PQC project tracker</title><meta name="description" content="Your 112-day post-quantum cryptography project workspace."><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <a href="#overview" class="brand"><span class="brand-icon">Q<span></span></span><div><strong>Quantum Path</strong><small>PQC PROJECT TRACKER</small></div></a>
+  <div class="profile"><span class="avatar">A</span><div><strong>Abhiram</strong><small>Personal workspace</small></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav">
+  <a href="#overview" data-view="overview"><span>◫</span> Overview</a>
+  <a href="#roadmap" data-view="roadmap"><span>▤</span> Phase roadmap</a>
+  <a href="#planner" data-view="planner"><span>▦</span> Daily planner</a>
+  <a href="#notes" data-view="notes"><span>✎</span> Project notes</a>
+  <a href="#setup" data-view="setup"><span>☑</span> System prerequisites</a>
+  <a href="#resources" data-view="resources"><span>◇</span> Resources</a>
+  <a href="#settings" data-view="settings"><span>⚙</span> Settings & backup</a>
+  </nav>
+  <div class="sidebar-foot"><div class="mini-progress"><div><span>Project progress</span><strong id="side-pct">0%</strong></div><div class="track dark"><i id="side-bar"></i></div><small id="side-detail">0 of 336 tasks</small></div><div class="local-label"><span></span> Saved in this browser</div></div>
+</aside>
+<div class="workspace">
+<header class="topbar"><button id="mobile-nav" class="icon-button menu-button" aria-label="Toggle navigation">☰</button><div><span class="breadcrumb">Workspace</span><span class="slash">/</span><strong id="crumb">Overview</strong></div><div class="top-right"><span id="top-date" class="desktop-date"></span><button class="btn btn-secondary compact" data-action="export">Export backup</button></div></header>
+<main id="content"></main>
+<footer>Quantum Path · Post-quantum migration project · <span id="save-status" aria-live="polite">Progress is stored locally on this device.</span></footer>
+</div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<input type="file" id="import-file" accept=".json,application/json" hidden>
+<script src="roadmap.js"></script><script src="app.js"></script>
+</body>
+</html>
